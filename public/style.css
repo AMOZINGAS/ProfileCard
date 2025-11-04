@@ -1,0 +1,50 @@
+.card {
+  width: 250px;
+  background-color: #fff;
+  border-radius: 16px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+  text-align: center;
+  padding: 20px;
+  font-family: Arial, sans-serif;
+  margin: 20px;
+}
+
+.avatar {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.name {
+  /* margin-left: 12px 0;
+  margin-right: 12px 0;
+  margin-top: 12px 0; */
+  color: #333;
+}
+
+.username {
+
+  color: #4a4a4a;
+  font-style: italic;
+  font-weight: 100;
+
+}
+
+.follow-btn {
+  background-color: #6a0dad;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.follow-btn:hover {
+  background-color: #520c8b;
+}
+
+.follow-btn.following {
+  background-color: #999;
+}
